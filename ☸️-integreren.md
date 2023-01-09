@@ -1,2 +1,2 @@
 ## De applicatie is geïntegreerd via:
-Vercel.com [lik](https://lose-your-head-the-client-case-1e9f.vercel.app/)
+Vercel.com [lik](https://your-tribe-for-life-profile-card-pi.vercel.app/)
