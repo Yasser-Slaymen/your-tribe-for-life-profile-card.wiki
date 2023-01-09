@@ -3,4 +3,4 @@ Welcome to the your-tribe-for-life-profile-card wiki!
 ### [Ontwerp](https://github.com/Yasser-Slaymen/keep-users-in-control-coding-the-curbs/blob/main/wiki/WhatsApp%20Image%202022-03-15%20at%208.56.42%20PM.jpeg)
 ### [Bouwen](https://github.com/Yasser-Slaymen/your-tribe-for-life-profile-card/wiki/%F0%9F%8F%97Bouwen)
 ### [Testen](https://github.com/Yasser-Slaymen/your-tribe-for-life-profile-card/wiki/%E2%98%B8%EF%B8%8FTesten)
-### [integreren](https://github.com/Yasser-Slaymen/keep-users-in-control-coding-the-curbs/blob/main/wiki/WhatsApp%20Image%202022-03-15%20at%208.56.42%20PM.jpeg)
+### [integreren](https://github.com/Yasser-Slaymen/your-tribe-for-life-profile-card/wiki/%E2%98%B8%EF%B8%8F-integreren)
