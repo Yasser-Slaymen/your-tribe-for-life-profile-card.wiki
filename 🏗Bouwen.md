@@ -1,4 +1,4 @@
-Ik begon met de bouwfase binnen deze applicatie door gebaseerde sveltekit app op te zetten. 
+Ik begon met de bouwfase binnen deze applicatie door gebaseerde Vue app op te zetten. Vervolgens maakte ik in Vue verschillende componenten daarna heb ik dit componenten naar homepagina geimporteert
 Zie hieronder een stukje code die het gewenste effect realiseert:
 
 ```
