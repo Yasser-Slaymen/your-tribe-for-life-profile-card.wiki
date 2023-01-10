@@ -1,1 +1,1 @@
-Tijdens analysefase
+Ik begon aan deze opdracht met zoeken naar inspiratie op het gebied van micri interactions gewoon opzoek gaan naar geanimeerde websites waar ik ideeën vandaan kon halen
