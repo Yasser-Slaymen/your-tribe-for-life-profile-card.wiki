@@ -3,7 +3,8 @@ Ik begon aan deze opdracht met zoeken naar inspiratie op het gebied van micri in
 
 * Licht gewicht: Vue.js is een zeer klein framework met een geringe footprint, waardoor het snel kan worden geladen en gebruikt.
 
-Eenvoudig te leren: Vue.js is eenvoudig te leren voor developers die al vertrouwd zijn met JavaScript, omdat het gebruik maakt van een aantal van dezelfde concepten.
+  Eenvoudig te leren: Vue.js is eenvoudig te leren voor developers die al vertrouwd zijn met JavaScript, omdat het gebruik maakt van een aantal van 
+  dezelfde concepten.
 
 * Flexibiliteit: Vue.js is flexibel en kan worden gebruikt voor zowel kleine als grote projecten, zowel op de client- als op de serverside.
 
